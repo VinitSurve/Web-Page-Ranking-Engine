@@ -1,0 +1,26 @@
+page_id,name,category,url
+P01,Home,General,https://campusweb.example/home
+P02,Mathematics,Education,https://campusweb.example/mathematics
+P03,Computer Science,Education,https://campusweb.example/computer-science
+P04,Python Programming,Programming,https://campusweb.example/python
+P05,Artificial Intelligence,Technology,https://campusweb.example/artificial-intelligence
+P06,Data Science,Technology,https://campusweb.example/data-science
+P07,Machine Learning,Technology,https://campusweb.example/machine-learning
+P08,Database Systems,Technology,https://campusweb.example/databases
+P09,Web Development,Programming,https://campusweb.example/web-development
+P10,Operating Systems,Technology,https://campusweb.example/operating-systems
+P11,Computer Networks,Technology,https://campusweb.example/networks
+P12,Algorithms,Education,https://campusweb.example/algorithms
+P13,Statistics,Education,https://campusweb.example/statistics
+P14,Cloud Computing,Technology,https://campusweb.example/cloud
+P15,Cybersecurity,Technology,https://campusweb.example/cybersecurity
+P16,Software Engineering,Education,https://campusweb.example/software-engineering
+P17,Mobile Development,Programming,https://campusweb.example/mobile-development
+P18,Data Structures,Education,https://campusweb.example/data-structures
+P19,Blockchain,Technology,https://campusweb.example/blockchain
+P20,Computer Graphics,Technology,https://campusweb.example/graphics
+P21,Research Portal,General,https://campusweb.example/research
+P22,Student Portal,General,https://campusweb.example/students
+P23,Faculty Portal,General,https://campusweb.example/faculty
+P24,Project Showcase,General,https://campusweb.example/projects
+P25,Learning Resources,General,https://campusweb.example/resources
