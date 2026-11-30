@@ -1,0 +1,26 @@
+rank,page_id,name,category,incoming_links,outgoing_links,pagerank_score
+1,P06,Data Science,Technology,7,4,0.0701092589109698
+2,P05,Artificial Intelligence,Technology,7,4,0.06845994501008515
+3,P14,Cloud Computing,Technology,6,5,0.0674463032960374
+4,P03,Computer Science,Education,9,7,0.060275425153944066
+5,P12,Algorithms,Education,7,4,0.05996487783516849
+6,P19,Blockchain,Technology,5,4,0.05690062199249077
+7,P21,Research Portal,General,6,5,0.053007587483631234
+8,P07,Machine Learning,Technology,4,4,0.051938286484351934
+9,P13,Statistics,Education,5,4,0.050922675598563776
+10,P15,Cybersecurity,Technology,4,4,0.047181457519919534
+11,P11,Computer Networks,Technology,4,4,0.04324560329138926
+12,P18,Data Structures,Education,5,4,0.0422302471756865
+13,P02,Mathematics,Education,6,4,0.042147210850608546
+14,P08,Database Systems,Technology,5,5,0.04209952576939566
+15,P10,Operating Systems,Technology,4,4,0.039691828372157546
+16,P04,Python Programming,Programming,6,5,0.03449467539217939
+17,P20,Computer Graphics,Technology,3,4,0.03421673027561847
+18,P24,Project Showcase,General,4,5,0.03336036528605331
+19,P09,Web Development,Programming,4,4,0.030184989990076433
+20,P17,Mobile Development,Programming,3,3,0.02294211505371853
+21,P16,Software Engineering,Education,4,4,0.02194686925795622
+22,P25,Learning Resources,General,2,5,0.008213400000000018
+23,P22,Student Portal,General,1,5,0.007020000000000016
+24,P23,Faculty Portal,General,0,5,0.006000000000000013
+25,P01,Home,General,0,5,0.006000000000000013

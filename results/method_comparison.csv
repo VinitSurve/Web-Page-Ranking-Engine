@@ -1,0 +1,4 @@
+method,damping_factor,score_sum,min_score,max_score,top_page_id,top_page_name,iterations,converged,fixed_point_residual_l1,max_abs_diff_vs_power_iteration,max_abs_diff_vs_eigenvector,max_abs_diff_vs_linear_system
+Power Iteration,0.85,1.000000000000002,0.006000000000000013,0.0701092589109698,P06,Data Science,36,True,4.552374065387721e-09,0.0,1.4189177610646198e-09,1.4189177055534685e-09
+Eigenvector Method,0.85,1.0,0.005999999999999986,0.07010925895059163,P06,Data Science,N/A (Direct Eigendecomposition),N/A (Closed-Form),8.569533971325427e-16,1.4189177610646198e-09,0.0,1.0408340855860843e-16
+Linear System Method,0.85,1.0,0.006000000000000001,0.0701092589505917,P06,Data Science,N/A (Direct Linear Solve),N/A (Closed-Form),1.3791051634015616e-16,1.4189177055534685e-09,1.0408340855860843e-16,0.0
