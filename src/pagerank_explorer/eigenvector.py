@@ -4,6 +4,7 @@ from pagerank_explorer.graph import WebGraph
 from pagerank_explorer.matrix import create_google_matrix
 
 
+# Compute PageRank by finding and normalizing the Google Matrix eigenvector for eigenvalue 1.
 def calculate_pagerank_eigenvector(
     graph: WebGraph,
     damping: float = 0.85,

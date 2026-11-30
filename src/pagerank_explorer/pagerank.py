@@ -14,6 +14,7 @@ class PageRankResult:
     convergence_history: list[float]
 
 
+# Compute PageRank iteratively via Power Iteration until L1 change falls below tolerance.
 def calculate_pagerank(
     graph: WebGraph,
     damping: float = 0.85,

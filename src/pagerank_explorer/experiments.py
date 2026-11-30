@@ -15,6 +15,7 @@ class DampingExperimentResult:
     converged: bool
 
 
+# Run PageRank across multiple damping factors to compare scores and convergence speed.
 def run_damping_experiment(
     graph: WebGraph,
     damping_factors: list[float] | None = None,
@@ -65,6 +66,7 @@ def run_damping_experiment(
     return results
 
 
+# Build a per-page table comparing ranks and scores across all tested damping factors.
 def compare_damping_rankings(
     graph: WebGraph,
     experiment_results: list[DampingExperimentResult],

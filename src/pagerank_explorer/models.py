@@ -8,6 +8,7 @@ class Page:
     category: str
     url: str = ""
 
+    # Validate that page ID, name, and category are not blank.
     def __post_init__(self):
         if not self.page_id.strip():
             raise ValueError("Page ID cannot be empty.")

@@ -9,6 +9,7 @@ from pagerank_explorer.graph import WebGraph
 from pagerank_explorer.pagerank import PageRankResult
 
 
+# Map each sorted page category to a consistent Matplotlib color.
 def get_category_colors(graph: WebGraph) -> dict[str, tuple]:
     """Create a consistent color mapping for page categories."""
 
@@ -24,6 +25,7 @@ def get_category_colors(graph: WebGraph) -> dict[str, tuple]:
     }
 
 
+# Plot the directed CampusWeb graph with nodes colored by category and sized by PageRank.
 def draw_network_graph(
     graph: WebGraph,
     page_rank_scores: np.ndarray | None = None,
@@ -153,6 +155,7 @@ def draw_network_graph(
     return figure
 
 
+# Plot a horizontal bar chart showing the top N pages ranked by PageRank.
 def draw_pagerank_bar_chart(
     graph: WebGraph,
     page_rank_scores: np.ndarray,
@@ -264,6 +267,7 @@ def draw_pagerank_bar_chart(
     return figure
 
 
+# Plot the L1 difference per iteration on a log scale to show convergence.
 def draw_convergence_plot(
     result: PageRankResult,
     tolerance: float = 1e-8,
@@ -352,6 +356,7 @@ def draw_convergence_plot(
     return figure
 
 
+# Plot a histogram of all PageRank scores with mean and median markers.
 def draw_score_distribution(
     page_rank_scores: np.ndarray,
     figsize: tuple[int, int] = (10, 6),

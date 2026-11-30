@@ -6,6 +6,7 @@ from pagerank_explorer.graph import WebGraph
 from pagerank_explorer.experiments import DampingExperimentResult
 
 
+# Plot how the top N pages' PageRank scores change across damping factors.
 def draw_damping_score_comparison(
     graph: WebGraph,
     experiment_results: list[DampingExperimentResult],
@@ -94,6 +95,7 @@ def draw_damping_score_comparison(
     return figure
 
 
+# Plot a bar chart of iterations needed to converge for each damping factor.
 def draw_damping_iterations_chart(
     experiment_results: list[DampingExperimentResult],
     figsize: tuple[int, int] = (10, 6),

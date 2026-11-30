@@ -4,6 +4,7 @@ from pathlib import Path
 from pagerank_explorer.models import Page
 
 
+# Read webpage records from a CSV file and return a list of Page objects.
 def load_pages(file_path: str | Path) -> list[Page]:
     pages = []
 
@@ -22,6 +23,7 @@ def load_pages(file_path: str | Path) -> list[Page]:
 
     return pages
 
+# Read directed (source, target) hyperlink pairs from a CSV file.
 def load_links(file_path: str | Path) -> list[tuple[str, str]]:
     links = []
 

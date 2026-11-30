@@ -4,6 +4,7 @@ from pagerank_explorer.graph import WebGraph
 from pagerank_explorer.matrix import create_transition_matrix
 
 
+# Compute exact PageRank by solving the linear system (I - d*P) * r = (1 - d) / N.
 def calculate_pagerank_linear_system(
     graph: WebGraph,
     damping: float = 0.85,

@@ -22,6 +22,7 @@ st.set_page_config(
 # LOAD DATA
 # --------------------------------------------------
 
+# Load and cache CampusWeb pages and links from the CSV files.
 @st.cache_data
 def load_dataset():
     pages = load_pages("data/pages.csv")
@@ -39,6 +40,7 @@ graph = WebGraph(pages, links)
 # CALCULATE PAGERANK
 # --------------------------------------------------
 
+# Run and cache PageRank calculation on the graph with default settings.
 @st.cache_data
 def calculate_default_pagerank(_graph):
     return calculate_pagerank(_graph)

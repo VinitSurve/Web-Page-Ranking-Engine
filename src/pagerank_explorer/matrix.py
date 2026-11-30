@@ -3,6 +3,7 @@ import numpy as np
 from pagerank_explorer.graph import WebGraph
 
 
+# Build the N x N binary adjacency matrix (rows = source, columns = target).
 def create_adjacency_matrix(graph: WebGraph) -> np.ndarray:
     number_of_pages = graph.number_of_pages
 
@@ -21,6 +22,7 @@ def create_adjacency_matrix(graph: WebGraph) -> np.ndarray:
 
     return matrix
 
+# Build the column-stochastic transition matrix, replacing dangling columns with 1/N.
 def create_transition_matrix(graph: WebGraph) -> np.ndarray:
     number_of_pages = graph.number_of_pages
 
@@ -55,6 +57,7 @@ def create_transition_matrix(graph: WebGraph) -> np.ndarray:
 
     return matrix
 
+# Combine the transition matrix and uniform teleportation into the Google Matrix.
 def create_google_matrix(
     graph: WebGraph,
     damping: float = 0.85,
